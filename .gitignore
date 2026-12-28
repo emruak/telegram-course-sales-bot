@@ -1,0 +1,22 @@
+# Private configuration
+.env
+*.env
+.env.*
+!*.env.example
+!.env.example
+
+# Runtime transaction data
+transactions.csv
+hashes.txt
+used_hashes.txt
+
+# Commercial documents (keep only the folder instructions)
+/files/*
+!/files/README.txt
+
+# Python / local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
